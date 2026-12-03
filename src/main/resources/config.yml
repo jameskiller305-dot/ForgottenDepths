@@ -1,0 +1,24 @@
+# Radius of the world border around The Forgotten Depths (blocks)
+world-border-radius: 1200
+
+rod:
+  cooldown-seconds: 60
+  tear-chance: 0.25          # chance per roll while the hook floats in water
+  tear-roll-seconds: 5       # how often a roll happens
+  portal-seconds: 45         # how long a portal stays open
+  unforgotten-delay-seconds: 3
+
+abyssal-pearl:
+  range: 10
+
+loot:
+  key-chance: 0.35               # per Drowned Kingdom chest
+  unforgotten-rod-chance: 0.35   # per sealed vault
+
+curse:
+  stage-2-seconds: 300   # 5 min  -> pressure every 20s
+  stage-3-seconds: 600   # 10 min -> occasional Darkness
+  stage-4-seconds: 900   # 15 min -> 1 heart every 20s
+
+recipe:
+  enabled: true          # 4 echo shards + 4 eyes of ender + fishing rod

@@ -1,0 +1,13 @@
+name: ForgottenDepths
+version: ${version}
+main: dev.forgotten.depths.ForgottenDepths
+api-version: '1.21'
+description: The Rod of the Forgotten and the dimension it was built to guard.
+commands:
+  forgotten:
+    description: Admin tools for The Forgotten Depths
+    usage: /forgotten <give|enter|exit> ...
+    permission: forgotten.admin
+permissions:
+  forgotten.admin:
+    default: op
